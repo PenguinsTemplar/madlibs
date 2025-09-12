@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+
+{% block title %}Form V2!{% endblock%}
+{% block page_name %}Greeter Form v2{% endblock%}
+{% block content %}
+    <form action="greet_2">
+        <input type="text" placeholder="your name" name="username">
+        <label for="compliments">Do you want compliments?</label>
+        <input id="compliments"name="wants_compliments" type="checkbox">
+        <button>Submit!</button>
+    </form>
+{% endblock %}
